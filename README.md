@@ -20,3 +20,7 @@ python3 main.py   # writes the sentence to /output/entry.txt
 5-pass edit that produced the final 171-character sentence.
 
 MIT licensed.
+
+[![Make.fun bounty](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![Rank](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/bento14/one-packet-genius-upgrade-2ed9c040/rank.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
+[![Reward](https://make.fun/badge/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040/bento14/one-packet-genius-upgrade-2ed9c040/reward.svg)](https://make.fun/bounty/u-bryanphan-one-packet-one-genius-upgrade-2ed9c040)
